@@ -5,7 +5,7 @@
 ### Oi! Eu sou Frosty 👋
 
 **Full Stack Dev.** Gosto de tirar ideia da cabeça e colocar para funcionar.
-Hoje isso é um jogo de RPG e um ecossistema de tecnologia.
+Hoje, isso é um RPG em pixel art e um ecossistema de tecnologia.
 
 [![Jogar Aether](https://img.shields.io/badge/%E2%96%B6%20Jogar%20Aether-f2bd4c?style=for-the-badge&labelColor=241b45)](https://realizarei.github.io/cronicas-de-aether/)
 [![kyluri.com](https://img.shields.io/badge/kyluri.com-0c0c0f?style=for-the-badge)](https://kyluri.com)
