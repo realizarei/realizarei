@@ -46,10 +46,6 @@ Um ecossistema de produtos de tecnologia que aproximam pessoas, ideias e possibi
 </tr>
 </table>
 
-## 🧭 Em que estou agora
-
-- 🏜️ Construindo **Âmbarra**, o reino do deserto de Crônicas de Aether
-- 🤖 Desenvolvendo a **Alice**, da Kyluri
 
 ## 💬 Vamos conversar
 
